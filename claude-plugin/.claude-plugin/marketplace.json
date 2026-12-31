@@ -1,0 +1,8 @@
+{
+  "name": "cuelyte-ai",
+  "owner": { "name": "Cuelyte AI", "email": "hello@cuelyte.com" },
+  "description": "Cuelyte AI's plugin for Claude",
+  "plugins": [
+    { "name": "cuelyte", "source": "./", "description": "Ask Claude about your Cuelyte AI meetings" }
+  ]
+}

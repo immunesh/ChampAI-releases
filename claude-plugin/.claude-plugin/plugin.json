@@ -1,0 +1,13 @@
+{
+  "name": "cuelyte",
+  "displayName": "Cuelyte AI",
+  "version": "0.1.0",
+  "description": "Ask Claude about your Cuelyte AI meetings: follow-up emails, action items and past decisions, from the notes on your own computer.",
+  "author": { "name": "Cuelyte AI", "email": "hello@cuelyte.com", "url": "https://www.cuelyte.com" },
+  "homepage": "https://www.cuelyte.com",
+  "keywords": ["meetings", "notes", "action-items", "follow-up", "productivity"],
+  "icon": "./icon.png",
+  "supportUrl": "https://www.cuelyte.com/support",
+  "privacyPolicyUrl": "https://www.cuelyte.com/privacy-policy",
+  "termsOfServiceUrl": "https://www.cuelyte.com/terms"
+}
